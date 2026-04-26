@@ -1,0 +1,31 @@
+body{
+    background-color: beige;
+}
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 400px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.5);
+}
+
+.text {
+    display: flex;
+    justify-content: center;
+}
+
+
+
